@@ -1,0 +1,572 @@
+body, div, h1, h2, h3, h4, h5, h6, p {
+	widows: 2;
+	orphans: 2;
+}
+h1, h2, h3, h4, h5, h6 {
+	font-weight: normal;
+	font-style: normal;
+	text-align: left;
+	page-break-after: avoid;
+}
+i {
+	font-style: italic;
+}
+b {
+	font-weight: bold;
+}
+ol,ul{
+	margin: 0;
+	padding: 0 0 0 1.75em;
+	border: 0;
+	outline: 0;
+}
+li{
+	margin: 0;
+	padding: 0;
+	border: 0;
+	outline: 0;
+}
+table {
+	width: 100%;
+}
+img, div, blockquote, aside {
+	padding: 0;
+	margin: 0;
+}
+aside{
+	display:block;
+}
+blockquote {
+	display:block;
+}
+cite {
+	font-style:inherit;
+}
+figure {
+	display: block;
+	padding: 0;
+	margin: 0;
+	page-break-inside: avoid;
+}
+figcaption {
+	display: block;
+	padding: 0;
+	margin: 0;
+}
+div.h100 {
+	text-align: center;
+	height: 100%;
+	max-width: 100%;
+	clear: both;
+}
+img.h100 {
+	height: 100%;
+	max-width: 100%;
+}
+div.w100 {
+	text-align: center;
+	max-height: 100%;
+	width: 100%;
+	clear: both;
+}
+img.w100 {
+	max-height: 100%;
+	width: 100%;
+}
+img.h1em {
+	height: 1em;
+}
+img.h2em {
+	height: 2em;
+}
+img.h4em {
+	height: 4em;
+}
+div.footnote {
+	margin-top: 15%;
+}
+hr.transition{
+	display: block;
+	border: none;
+	margin: 0;
+}
+div.w50c {
+	text-align: center;
+	max-height: 100%;
+	margin: 0 25%;
+	clear: both;
+}
+div.w80c {
+	text-align: center;
+	max-height: 100%;
+	margin: 0 10%;
+	clear: both;
+}
+div.line-10 {
+    margin: 1.5em 45%;
+    width: 10%;
+    text-align: center;
+    border-bottom: 1px solid;
+}
+div.line-10-chapter {
+    margin: 1em 45% 1.5em 45%;
+    width: 10%;
+    text-align: center;
+    border-bottom: 1px solid;
+}
+div.line-10-chapter-space {
+    margin: 1em 45% 10% 45%;
+    width: 10%;
+    text-align: center;
+    border-bottom: 1px solid;
+}
+div.line-15-part {
+    margin: 1.25em 42.5% 10% 42.5%;
+    width: 15%;
+    text-align: center;
+    border-bottom: 1px solid;
+}
+div.line-50 {
+    margin: 1em 25% 10% 25%;
+    width: 50%;
+    text-align: center;
+    border-bottom: 1px solid;
+}
+h1.x01-FM-Ad-Card-Head {
+	font-family:"Cochin LT Std", "Georgia", serif;
+	font-size:0.833em;
+	margin: 15% 0 1em 0;
+	text-align:center;
+	text-indent:0;
+}
+p.x01-FM-Ad-Card-List {
+	font-family:"Minion Pro", "Georgia", serif;
+	font-size:0.792em;
+	font-style:italic;
+	margin: 0.63em 0 0 0;
+	text-align:center;
+	text-indent:0;
+}
+p.x01-FM-Contents-A-Head {
+	font-family:"Minion Pro", "Georgia", serif;
+	font-size:0.833em;
+	margin: 0.3em 1.4em;
+	text-indent:0;
+}
+p.x01-FM-Contents-BM-Head {
+	font-family:"Cochin LT Std", "Georgia", serif;
+	font-size:0.833em;
+	margin: 0.9em 1.4em 0 0;
+	text-indent:0;
+}
+p.x01-FM-Contents-BM-Head-First {
+	font-family:"Cochin LT Std", "Georgia", serif;
+	font-size:0.833em;
+	margin: 3.2em 1.4em 0 0;
+	text-indent:0;
+}
+p.x01-FM-Contents-CT {
+	font-family:"Cochin LT Std", "Georgia", serif;
+	font-size:0.833em;
+	margin: 0 1.4em;
+	text-indent:0;
+}
+p.x01-FM-Contents-FM-Head {
+	font-family:"Cochin LT Std", "Georgia", serif;
+	font-size:0.833em;
+	margin: 0;
+	text-indent:0;
+}
+p.x01-FM-Contents-FM-Head-First {
+	font-family:"Cochin LT Std", "Georgia", serif;
+	font-size:0.833em;
+	margin: 15% 0 0 0;
+	text-indent:0;
+}
+p.x01-FM-Contents-PT {
+	font-family:"Fort Medium", "Helvetica", sans-serif;
+	font-size:0.708em;
+	font-weight:bold;
+	margin: 2.12em 0 0.35em 0;
+	text-indent:0;
+}
+p.x01-FM-Copyright-Text {
+	font-family:"Minion Pro", "Georgia", serif;
+	font-size:0.667em;
+	margin: 0;
+	text-align:center;
+	text-indent:0;
+}
+p.x01-FM-Copyright-Text-Space {
+	font-family:"Minion Pro", "Georgia", serif;
+	font-size:0.667em;
+	margin: 1.12em 0 0 0;
+	text-align:center;
+	text-indent:0;
+}
+p.x01-FM-Dedi-Body {
+	font-family:"Minion Pro", "Georgia", serif;
+	font-size:0.792em;
+	margin:0 1.47em;
+	text-align:center;
+	text-indent:0;
+}
+p.x01-FM-Dedi-Body-First {
+	font-family:"Minion Pro", "Georgia", serif;
+	font-size:0.833em;
+	font-style:italic;
+	margin: 15% 0 0 0;
+	text-align:center;
+	text-indent:0;
+}
+p.x01-FM-Epigraph-FL {
+	font-family:"Minion Pro", "Georgia", serif;
+	font-size:0.792em;
+	margin: 1.89em 10% 0 10%;
+	text-indent:0;
+}
+p.x01-FM-Epigraph-FL-First {
+	font-family:"Minion Pro", "Georgia", serif;
+	font-size:0.792em;
+	margin: 15% 10% 0 10%;
+	text-indent:0;
+}
+p.x01-FM-Epigraph-Source {
+	font-family:"Minion Pro", "Georgia", serif;
+	font-size:0.75em;
+	margin: 0.67em 0 0 0;
+	text-align:center;
+	text-indent:0;
+}
+p.x01-FM-Epigraph-Source-2 {
+	font-family:"Minion Pro", "Georgia", serif;
+	font-size:0.75em;
+	margin: 0;
+	text-align:center;
+	text-indent:0;
+}
+h1.x01-FM-Head {
+	font-family:"Cochin LT Std", "Georgia", serif;
+	font-size:1em;
+	margin: 15% 0 0 0;
+	page-break-after:avoid;
+	text-align:center;
+	text-indent:0;
+}
+p.x02-Part-Epigraph-FL {
+	font-family:"Minion Pro", "Georgia", serif;
+	font-size:0.792em;
+	margin: 1.89em 10% 0 10%;
+	text-indent:0;
+}
+p.x02-Part-Epigraph-Source {
+	font-family:"Minion Pro", "Georgia", serif;
+	font-size:0.75em;
+	margin: 0.67em 0 0 0;
+	text-align:center;
+	text-indent:0;
+}
+h1.x02-Part-Number {
+	font-family:"Fort", "Helvetica", sans-serif;
+	font-size:0.75em;
+	margin: 15% 0 .5em 0;
+	text-align:center;
+	text-indent:0;
+}
+/*May want to look at the style below*/
+h1.x02-Part-Title {
+	font-family:"Cochin LT Std", "Georgia", serif;
+	font-size:1.5em;
+	margin: 0;
+	text-align:center;
+	text-indent:0;
+}
+p.x03-CO-Body-Text {
+	font-family:"Minion Pro", "Georgia", serif;
+	font-size:0.813em;
+	margin: 0;
+	text-indent:0;
+}
+p.x03-Chapter-Epigraph-FL {
+	font-family:"Minion Pro", "Georgia", serif;
+	font-size:0.729em;
+	margin: 2.06em 3.77em 0.91em 3.77em;
+	text-indent:0;
+}
+h2.x03-Chapter-Number {
+	font-family:"Fort", "Helvetica", sans-serif;
+	font-size:0.667em;
+	margin: 15% 0 0 0;
+	page-break-after:avoid;
+	text-align:center;
+	text-indent:0;
+}
+h2.x03-Chapter-Subtitle {
+	font-family:"Minion Pro", "Georgia", serif;
+	font-size:1em;
+	font-style:italic;
+	margin: 0 0 15% 0;
+	page-break-after:avoid;
+	text-align:center;
+	text-indent:0;
+}
+h2.x03-Chapter-Title {
+	font-family:"Cochin LT Std", "Georgia", serif;
+	font-size:1.083em;
+	font-weight:bold;
+	margin: 0 0 10% 0;
+	page-break-after:avoid;
+	text-align:center;
+	text-indent:0;
+}
+p.x03-Chapter-Title-BRK {
+	font-family:"Minion Pro", "Georgia", serif;
+	font-size:1.083em;
+	font-style:italic;
+	margin: 15% 0 10% 0;
+	page-break-after:avoid;
+	text-align:center;
+	text-indent:0;
+}
+p.x04-Body-Text {
+	font-family:"Minion Pro", "Georgia", serif;
+	font-size:0.813em;
+	margin: 0;
+	text-indent:1.44em;
+}
+p.x04-Body-Text-FL {
+	font-family:"Minion Pro", "Georgia", serif;
+	font-size:0.813em;
+	margin: 0;
+	text-indent:0;
+}
+p.x04-Space-Break-FL {
+	font-family:"Minion Pro", "Georgia", serif;
+	font-size:0.813em;
+	margin: 0;
+	text-indent:0;
+}
+div.x04-Space-Break-Orn {
+	font-family:"Minion Pro", "Georgia", serif;
+	font-size:2.438em;
+	margin: 0;
+	page-break-after:avoid;
+	text-align:center;
+	text-indent:0;
+}
+h3.x05-Head-A {
+	font-family:"Fort Medium", "Helvetica", sans-serif;
+	font-size:0.667em;
+	font-weight:bold;
+	margin: 2em 0 1em 0;
+	page-break-after:avoid;
+	text-indent:0;
+}
+h3.x05-Head-A-No-Space {
+	font-family:"Fort Medium", "Helvetica", sans-serif;
+	font-size:0.667em;
+	font-weight:bold;
+	margin: 2em 0 1em 0;
+	page-break-after:avoid;
+	text-indent:0;
+}
+p.x06-Extract-1P {
+	font-family:"Minion Pro", "Georgia", serif;
+	font-size:0.75em;
+	margin: 1.78em 1.56em;
+	text-indent:0;
+}
+p.x07-List-Numbered {
+	font-family:"Minion Pro", "Georgia", serif;
+	font-size:0.729em;
+	margin: 0 1.6em 0 3.09em;
+	text-indent:-3.09em;
+}
+p.x07-List-Numbered-First {
+	font-family:"Minion Pro", "Georgia", serif;
+	font-size:0.729em;
+	margin: 0 1.6em 0 3.09em;
+	text-indent:-3.09em;
+}
+p.x07-List-Numbered-Last {
+	font-family:"Minion Pro", "Georgia", serif;
+	font-size:0.729em;
+	margin: 0 1.6em 0 3.09em;
+	text-indent:-3.09em;
+}
+/*May want to look at the style below*/
+p.x07-List-Unnumbered {
+	font-family:"Minion Pro", "Georgia", serif;
+	font-size:0.75em;
+	margin: 0 1.56em 0 10%;
+	text-indent:-3%;
+}
+/*May want to look at the style below*/
+p.x07-List-Unnumbered-First {
+	font-family:"Minion Pro", "Georgia", serif;
+	font-size:0.75em;
+	margin: 1.78em 1.56em 0 10%;
+	text-indent:-3%;
+}
+/*May want to look at the style below*/
+p.x07-List-Unnumbered-Last {
+	font-family:"Minion Pro", "Georgia", serif;
+	font-size:0.75em;
+	margin: 0 1.56em 1.78em 10%;
+	text-indent:-3%;
+}
+p.x12-Insert-Caption {
+	font-family:"Minion Pro", "Georgia", serif;
+	font-size:0.708em;
+	margin: .5em 0 0 0;
+	text-align:center;
+	text-indent:0;
+}
+h1.x13-BM-Ack-Head {
+	font-family:"Cochin LT Std", "Georgia", serif;
+	font-size:1em;
+	margin: 15% 0 0 0;
+	page-break-after:avoid;
+	text-align:center;
+	text-indent:0;
+}
+p.x13-BM-Biblio-Head-A {
+	font-family:"Cochin LT Std", "Georgia", serif;
+	font-size:0.667em;
+	font-weight:bold;
+	margin: 1.12em 0 0.37em 0;
+	text-align:center;
+	text-indent:0;
+}
+p.x13-BM-Endnotes {
+	font-family:"Minion Pro", "Georgia", serif;
+	font-size:0.688em;
+	margin: 0 0 0 1.6em;
+	text-indent:-1.6em;
+}
+p.x13-BM-Endnotes-1 {
+	font-family:"Minion Pro", "Georgia", serif;
+	font-size:0.688em;
+	margin: 0 0 0 1.2em;
+	text-indent:-1.2em;
+}
+p.x13-BM-Endnotes-Head-A {
+	font-family:"Cochin LT Std", "Georgia", serif;
+	font-size:0.7em;
+	font-weight:bold;
+	margin: 1.12em 0 0.37em 0;
+	text-align:center;
+	text-indent:0;
+}
+p.x13-BM-Glos-Text {
+	font-family:"Minion Pro", "Georgia", serif;
+	font-size:0.792em;
+	margin: .5em 0 0 2em;
+	text-indent:-2em;
+}
+p.x01-FM-Glos-Text {
+	font-family:"Minion Pro", "Georgia", serif;
+	font-size:0.792em;
+	margin: .5em 0 0 2em;
+	text-indent:-2em;
+}
+
+h1.x13-BM-Head {
+	font-family:"Cochin LT Std", "Georgia", serif;
+	font-size:1em;
+	margin: 15% 0 0 0;
+	page-break-after:avoid;
+	text-align:center;
+	text-indent:0;
+}
+h1.x13-BM-Index-Head {
+	font-family:"Cochin LT Std", "Georgia", serif;
+	font-size:1em;
+	margin: 5% 0 0 0;
+	page-break-after:avoid;
+	text-align:center;
+	text-indent:0;
+}
+p.x13-BM-Index-1 {
+	font-family:"Minion Pro", "Georgia", serif;
+	font-size:0.667em;
+	margin: 0 0 0 3em;
+	text-indent:-3em;
+}
+p.x13-BM-Index-Alpha {
+	font-family:"Minion Pro", "Georgia", serif;
+	font-size:0.667em;
+	margin: 1.25em 0 0 3em;
+	text-indent:-3em;
+}
+span.BM-Endnotes-Head-A {
+	font-family:"Fort", "Helvetica", sans-serif;
+	font-weight: normal;
+}
+sup.endnote {
+	vertical-align:super;
+	font-size: 65%;
+	line-height: 0;
+}
+i.SCAP-ITAL {
+	font-style:italic;
+	font-size: 70%;
+}
+span.SCAP {
+	font-size: 70%;
+}
+p.x03-CO-Body-Text::first-letter{
+	font-size:2.6em;
+	line-height:0.85;
+	float:left;
+	margin:0 0.05em 0 0;
+	font-family:"Cochin LT Std", "Georgia", serif;
+}
+p.x04-Space-Break-FL::first-line {
+    font-family:"Fort", "Helvetica", sans-serif;
+    font-variant: small-caps;
+}
+h1.x13-BM-About-Au-Head {
+	font-family:"Cochin LT Std", "Georgia", serif;
+	font-size:1em;
+	margin: 15% 0 0 0;
+	page-break-after:avoid;
+	text-align:center;
+	text-indent:0;
+}
+p.x13-BM-About-Au {
+	font-family: "Minion Pro", "Georgia", serif;
+	font-size: 0.813em;
+	margin: 1.5em 0 0 0;
+	text-indent: 0em;
+}
+p.x13-BM-Index-Note {
+	font-family:"Minion Pro", "Georgia", serif;
+	font-size:0.667em;
+	margin: 0 0 1em 0;
+	text-indent:0;
+}
+
+
+/* ----- NAV BARS ----- */
+
+div.x13-BM-Index-Nav-Bar {
+	margin:1em 0;
+	page-break-inside:avoid;
+	border-bottom: 2px solid #999999;
+	border-top: 2px solid #999999;
+	width:100%;
+}
+p.x13-BM-Index-Nav-Bar {
+	font-family:"Minion Pro", "Georgia", serif;
+	font-size:1em;
+	margin:.1em;
+	padding:.4em;
+	line-height:1.5em;
+	text-align:center;
+}
+span.x13-BM-Index-Nav-Bar-Letter {
+	text-align:center;
+	padding:0 .15em;
+	color:#999999;
+}
